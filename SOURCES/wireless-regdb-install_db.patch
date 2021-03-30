@@ -1,6 +1,7 @@
-diff -up wireless-regdb-2018.05.31/Makefile.install_db wireless-regdb-2018.05.31/Makefile
---- wireless-regdb-2018.05.31/Makefile.install_db	2018-07-05 15:17:03.698486949 -0400
-+++ wireless-regdb-2018.05.31/Makefile	2018-07-05 15:20:33.537313703 -0400
+Index: wireless-regdb-2020.04.29/Makefile
+===================================================================
+--- wireless-regdb-2020.04.29.orig/Makefile
++++ wireless-regdb-2020.04.29/Makefile
 @@ -41,7 +41,8 @@ REGDB_CHANGED = $(shell $(SHA1SUM) -c --
                  echo maintainer-clean $(REGDB_PUBKEY) $(REGDB_PUBCERT); \
          fi)

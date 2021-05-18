@@ -1,12 +1,12 @@
 %define         crda_version    3.18
-%define         regdb_version   2018.05.31
+%define         regdb_version   2020.04.29
 
 %global         _firmwarepath	/usr/lib/firmware
 %global		_udevrulesdir	/usr/lib/udev/rules.d
 
 Name:           crda
 Version:        %{crda_version}_%{regdb_version}
-Release:        3%{?dist}
+Release:        1%{?dist}
 Summary:        Regulatory compliance daemon for 802.11 wireless networking
 BuildArch:      noarch
 
@@ -57,7 +57,15 @@ install -D -pm 0644 %SOURCE3 %{buildroot}%{_udevrulesdir}/85-regulatory.rules
 %doc wireless-regdb-%{regdb_version}/README
 
 %changelog
-* Fri Jul 27 2018 Stanislaw Gruszka <sgruszka@redhat.com> - 2018.05.31-2
+* Mon Nov 09 2020 Jarod Wilson <jarod@redhat.com> - 2020.04.29-1
+- Update to wireless-regdb 2020.04.29 release for additional US spectrum
+- Resolves: rhbz#1892700
+
+* Mon Apr 01 2019 John W. Linville <linville@redhat.com> -  2018.05.31-4
+- Bump NVR to test CI-related build changes
+- Correct Release value for preceding changelog entry
+
+* Fri Jul 27 2018 Stanislaw Gruszka <sgruszka@redhat.com> - 2018.05.31-3
 - Remove crda package, since kernel 4.15 is sufficient to provide only
   wireless-regdb package
 
